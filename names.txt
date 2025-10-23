@@ -1,1 +1,9 @@
-hjfjg
+git init intitialize the repository
+git add . adds all content and changes 
+git commit -m "message"  commit everything in the repository
+Rahlu rana 
+fjf
+git restore --staged names.txt  git add . ka ulta kr dega
+
+git reset comit id will reset all the commit just above it
+git stash
